@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { Interlace } from "@/components/Interlace";
 import { Reveal } from "@/components/Reveal";
 import { CTA } from "@/components/CTA";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Stedan Ampofo — product designer, full-stack engineer, AI. Based in Accra.",
+  description: `${site.fullName} — ${site.role}, based in ${site.location}. ${site.tagline}`,
 };
 
 const stack = [
@@ -27,7 +28,7 @@ export default function About() {
         <div className="grid gap-[clamp(28px,5vw,64px)] md:grid-cols-2">
           <div className="space-y-4 text-[16.5px] font-light leading-[1.65]">
             <p>
-              I&apos;m Stedan, based in Accra. I work across brand, product design and engineering,
+              I&apos;m Stedan, a product engineer based in Accra. I work across brand, product design and engineering,
               which started as necessity and turned into the thing I&apos;m actually good at:
               carrying an idea from positioning through to something running in production without
               losing it in a handoff.

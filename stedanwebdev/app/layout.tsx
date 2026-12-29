@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     default: `${site.fullName} — ${site.role}`,
     template: `%s — ${site.name}`,
   },
-  description: site.tagline,
+  description: `${site.role}. ${site.tagline}`,
   icons: { icon: "/brand/favicon.svg" },
   openGraph: {
     title: `${site.fullName} — ${site.role}`,
-    description: site.tagline,
+    description: `${site.role}. ${site.tagline}`,
     url: site.url,
     siteName: site.name,
     type: "website",

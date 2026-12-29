@@ -7,9 +7,8 @@ export const site = {
   name: "Stedan.",
   fullName: "Stedan Ampofo",
   url: "https://www.stedan.site",            // <-- change when the domain is live
-  role: "Product designer, full-stack engineer, AI",
-  tagline:
-    "I help ambitious startups and small businesses build a brand and digital presence that matches what they're actually building.",
+  role: "Product Engineer",
+  tagline: "I design, build and brand AI-powered products.",
   location: "Accra, Ghana",
   email: "stedanampofo19@gmail.com",           // <-- swap for hello@yourdomain when ready
   socials: {

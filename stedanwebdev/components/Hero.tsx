@@ -15,13 +15,10 @@ export function Hero() {
             <br />
             make it<span className="text-accent">.</span>
           </h1>
-          <p className="mt-6 max-w-[25em] text-[clamp(16.5px,1.8vw,21px)] font-light leading-[1.5]">
-            {site.tagline}
+          <p className="mt-6 max-w-[25em] text-balance text-[clamp(16.5px,1.8vw,21px)] font-light leading-[1.5]">
+            <span className="font-medium">{site.role}.</span> {site.tagline}
           </p>
           <div className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-ink-soft">
-            <span>Product design</span>
-            <span>Full-stack engineering</span>
-            <span>AI systems</span>
             <span>Accra, working with UK teams</span>
           </div>
           <div className="mt-8 flex flex-wrap gap-3">

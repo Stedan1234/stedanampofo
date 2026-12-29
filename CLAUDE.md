@@ -4,7 +4,7 @@ Guidance for AI assistants working in this repository.
 
 ## What this is
 
-The personal portfolio / studio site for **Stedan Ampofo** ("Stedan."), a product designer and full-stack engineer based in Accra. It markets services (brand, product design and build, AI), shows case studies, and hosts a small blog. Deployed on **Vercel** (production URL in `lib/site.ts` → `site.url`).
+The personal portfolio / studio site for **Stedan Ampofo** ("Stedan."), a Product Engineer based in Accra. It markets services (brand, product design and build, AI), shows case studies, and hosts a small blog. Deployed on **Vercel** (production URL in `lib/site.ts` → `site.url`).
 
 ## Repository layout
 
