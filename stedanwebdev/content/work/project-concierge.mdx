@@ -1,0 +1,58 @@
+---
+title: "The AI on my site can't quote you a price"
+slug: "project-concierge"
+summary: "An assistant that turns a rough idea into a costed brief. It kept getting the prices wrong, so I took them away from it."
+date: "2026-12-30"
+tags: ["AI product", "Product design", "Full-stack"]
+draft: true
+nature: "own"
+role: "Product, design and build · my own site · October 2026"
+year: "2026"
+cover: "/work/concierge/entry.webp"
+---
+
+## The problem
+
+People who want something built often can't say what they need yet. A contact form asks them to write a brief before anyone has helped them think, so they either close the tab or send one line.
+
+I wanted the first ten minutes of a discovery call to happen on the page. You describe what you're making, get four useful questions back, then an approach, a starting cost and a brief you can send me.
+
+![The assistant's entry box on the homepage, with four example prompts](/work/concierge/entry.webp "Where it starts: one box, and four prompts for anyone who doesn't know how to begin.")
+
+## What went wrong
+
+The first versions knew my prices, and they got them wrong. Asked about a website with an AI feature, the model would quote the website alone. Given a budget, it would hand the same number back as the quote.
+
+I added rules to the prompt. None of them fixed it reliably, and a wrong price is a promise I'd have to break on the first call.
+
+## Three decisions
+
+### Take the numbers away
+
+The model is good at reading a rambling message and working out which services it needs. It is bad at adding up. So I split the job.
+
+The model names the services. Code looks up each price, adds them together and applies the brand and website bundle. The assistant's instructions contain no prices or timelines at all, so it has none to misquote. The figures come from the same file as my services page, so the two can't disagree.
+
+![The costing panel, listing three services with a combined starting price](/work/concierge/costing.webp "The costing panel. Every figure here comes from code, and none of it passes through the model.")
+
+### Ask once
+
+Chatbots that ask one question at a time feel like a form with a delay. This one reads your idea back to you, then asks four questions in one message and says that's the whole set. You can skip any of them. The next reply gives you something: an approach and a costing.
+
+### Tell people when the budget is short
+
+If your budget sits below the starting price, code spots the gap and the assistant is told to say so plainly, then describe a smaller piece of work done properly. It has no authority to discount. I'd rather lose an enquiry on the page than three weeks into a project.
+
+## When it breaks
+
+If the step that identifies services fails, you still get a reply, without a costing. If the whole request fails, your message goes back in the box and my email address appears.
+
+One failure was mine. After launch, a missing setting sent every request to the wrong AI provider with no key, and visitors got a generic error. I changed the code to choose the provider from the key that's present, so that setting can't be forgotten again.
+
+## What I'd do differently
+
+**I'd measure it from day one.** I can't yet say how many people start a conversation or how many reach a brief. Without that I'm guessing at what to improve.
+
+**I'd keep a test set.** I found the pricing errors by using it. Twenty saved enquiries with known answers would catch the next one before a visitor does.
+
+**I'd move the usage limits out of memory.** They reset whenever the server restarts, so they slow abuse down without stopping it. A spending cap on the AI account is the real protection.

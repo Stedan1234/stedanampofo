@@ -87,7 +87,7 @@ date: "2026-10-04"         # ISO string; used for sorting
 tags: ["Design"]
 draft: false               # true = visible in `npm run dev` only, never in production
 # work/ only:
-nature: "client"           # or "concept" — concepts show a "self-initiated, no client" notice. Use honestly.
+nature: "client"           # or "own" (my own live product), or "concept" — concepts show a "self-initiated, no client" notice. Use honestly.
 role: "..."
 year: "2026"
 cover: "/work/<slug>/cover.png"

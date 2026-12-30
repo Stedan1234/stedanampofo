@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 // import remarkGfm from 'remark-gfm';
 import { CTA } from '@/components/CTA';
-import { getDoc, getDocs, getSlugs } from '@/lib/content';
+import { natureLabel, getDoc, getDocs, getSlugs } from '@/lib/content';
 import { toHtml } from '@/lib/markdown';
 
 export function generateStaticParams() {
@@ -54,7 +54,7 @@ const html = await toHtml(doc.body);
                 : 'rounded-full bg-[var(--wash)] px-2.5 py-0.5 text-accent-text'
             }
           >
-            {doc.nature === 'concept' ? 'Concept' : 'Client work'}
+            {natureLabel(doc.nature)}
           </span>
           {doc.year && <span className='text-ink-soft'>{doc.year}</span>}
         </div>

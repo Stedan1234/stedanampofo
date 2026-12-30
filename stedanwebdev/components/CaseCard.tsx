@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Doc } from "@/lib/content";
+import { natureLabel, type Doc } from "@/lib/content";
 
 export function CaseCard({ doc }: { doc: Doc }) {
   return (
@@ -29,7 +29,7 @@ export function CaseCard({ doc }: { doc: Doc }) {
               : "rounded-full bg-[var(--wash)] px-2.5 py-0.5 text-accent-text"
           }
         >
-          {doc.nature === "concept" ? "Concept" : "Client work"}
+          {natureLabel(doc.nature)}
         </span>
         {doc.year && <span className="text-ink-soft">{doc.year}</span>}
       </div>

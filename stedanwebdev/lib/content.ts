@@ -11,7 +11,7 @@ export type Doc = {
   summary: string;
   date: string;
   /** "client" = real paid or employed work. "concept" = self-initiated / speculative. */
-  nature?: "client" | "concept";
+  nature?: "client" | "concept" | "own";
   role?: string;
   year?: string;
   tags: string[];
@@ -66,4 +66,11 @@ export function formatDate(d: string) {
     month: "short",
     year: "numeric",
   });
+}
+
+/** The tag shown on a case study: who the work was for. */
+export function natureLabel(nature: Doc["nature"]): string {
+  if (nature === "concept") return "Concept";
+  if (nature === "own") return "Own product";
+  return "Client work";
 }
