@@ -39,9 +39,8 @@ export default function About() {
               website and digital assets for New Leaf Fertility, and build my own products.
             </p>
             <p>
-              I&apos;m moving deliberately toward AI engineering. Not as a label, but because the
-              interesting design problems now sit in how model-backed products behave when they
-              get things wrong.
+              I focus on AI products, because the interesting design problems now sit in how they
+              behave when they get things wrong.
             </p>
             <p>
               I work with startups and small businesses in the UK and Ghana. If you&apos;re
